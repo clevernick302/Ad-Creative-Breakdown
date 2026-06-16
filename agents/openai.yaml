@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Ad Creative Breakdown"
+  short_description: "拆解广告素材，支持视频转写、关键帧提取和创意测试变量提炼。"
+  default_prompt: "Use $ad-creative-breakdown to extract transcript/key frames from this video ad and turn it into reusable creative testing variables."
